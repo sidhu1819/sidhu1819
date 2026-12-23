@@ -1,119 +1,212 @@
+ <div align="center">
 
-<h1 align="center">Hi 👋, I'm Siddhartha Reddy</h1>
+# Hi 👋, I'm Siddhartha Reddy
 
-<h3 align="center">
-AI Engineer | Full-Stack Developer | Data Science Enthusiast
-</h3>
+### AI Engineer | AI Agents | Machine Learning
 
-<p align="center">
-  Building intelligent systems, AI-powered applications, and scalable software solutions.
-</p>
+*Building intelligent systems, AI-powered developer tools, and practical software solutions.*
 
-<p align="center">
-  <a href="https://sidhu1819.github.io/portfolio/">
-    Portfolio
-  </a> •
-  <a href="https://github.com/sidhu1819">
-    GitHub
-  </a> •
-  <a href="mailto:832siddhartha@gmail.com">
-    Email
-  </a>
-</p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sidhu1819.github.io/portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/medapati-siddhartha-reddy-861999329)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/sidhu1819)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:832siddhartha@gmail.com)
+
+</div>
 
 ---
 
-### 👨‍💻 About Me
+## 👨‍💻 About Me
 
-- 🎓 B.Tech CSE (Data Science) student at ANITS, 2024–2028.
-- 🤖 Currently working as an AI Engineer at Astrivya.ai.
-- 🧠 Contributing to **Memnoth**, a persistent memory system for AI coding agents.
+I'm a Computer Science Engineering student specializing in Data Science, passionate about building intelligent applications and exploring the intersection of AI and software engineering.
+
+- 🤖 Currently working as an **AI Engineer Intern at Astrivya.ai**.
+- 🧠 Contributing to **[Memnoth](https://github.com/sidhu1819/memnoth)** – a persistent memory system for AI coding agents.
 - 🔗 Exploring MCP servers, AI agents, knowledge graphs, and context management.
-- 📊 Interested in Machine Learning, Data Engineering, and intelligent applications.
-- 💻 Experienced in building full-stack applications and REST APIs.
-- 🌱 Continuously learning, building, and exploring new technologies.
+- ⚡ Interested in building token-efficient AI workflows and intelligent developer tools.
+- 📊 Exploring Machine Learning, NLP, LLMs, RAG, and Data Engineering.
+- 🎓 B.Tech CSE (Data Science) at ANITS (2024–2028).
 
 ---
 
-### 💼 Experience
+## 🚀 What I'm Working On
 
-**AI Engineer Intern | Astrivya.ai**
-- Developing CLI-based AI coding tools.
-- Integrating MCP servers with AI agents.
-- Working on Memnoth's knowledge graph, code relationships, and memory retrieval.
+### Memnoth – AI Agent Memory & Knowledge Graph
 
-**Data Science Intern | App Genesis**
-- Data preprocessing and exploratory data analysis.
-- Working with Python, Pandas, NumPy, and Scikit-learn.
-- Preparing datasets for machine learning workflows.
+[![Memnoth](https://img.shields.io/badge/Project-Memnoth-8B5CF6?style=flat-square&logo=github)](https://github.com/sidhu1819/memnoth)
+[![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)](https://www.rust-lang.org/)
+[![MCP](https://img.shields.io/badge/Model_Context_Protocol-AI_Agents-blue?style=flat-square)](https://modelcontextprotocol.io/)
 
-**Freelance Full-Stack Developer**
-- Developed inventory management solutions using PostgreSQL and REST APIs.
+Working on a persistent memory system designed to improve how AI coding agents understand and interact with codebases.
+
+**Areas of contribution:**
+- MCP server integration and tool interactions.
+- Knowledge graph design and code relationship mapping.
+- Memory retrieval and context management.
+- Token-efficient context handling.
+- Testing AI coding agents and subagent workflows.
+
+---
+
+## 💼 Experience
+
+**AI Engineer Intern | Astrivya.ai**  
+*November 2026 – Present*
+
+- Developing CLI-based AI coding tools and integrating MCP servers.
+- Contributing to Memnoth's persistent memory and knowledge graph capabilities.
+- Exploring codebase relationships and graph-based memory retrieval.
+- Working on context management for AI coding agents.
+
+**Data Science Intern | App Genesis**  
+*May 2026 – June 2026*
+
+- Performed data preprocessing and cleaning using Python, Pandas, and NumPy.
+- Applied feature engineering, categorical encoding, and feature scaling.
+- Used Scikit-learn for dataset preparation.
+- Conducted exploratory data analysis and visualization using Matplotlib and Seaborn.
+
+**Freelance Full-Stack Developer | Amaravathi Ice Factory**
+
+- Developed an inventory management system to replace paper-based tracking.
+- Designed PostgreSQL schemas and REST APIs for inventory management and sales reporting.
+
+**Freelance Flutter Developer | AR Spicy Darbar**
+
 - Customized Flutter-based restaurant management software.
+- Handled application updates and maintenance.
 
 ---
 
-### 🚀 Featured Projects
+## 🏗️ Featured Projects
 
-| Project | Description | Technologies |
-|---|---|---|
-| [Memnoth](https://github.com/sidhu1819/memnoth) | Persistent memory vault, code graph, and MCP server for AI coding agents. | Rust, MCP |
-| Smart Hotel Management | Real-time hotel table monitoring using computer vision. | Python, YOLO, PyTorch, FastAPI, React |
-| CRML Course Recommender | ML-based course recommendation platform. | React, Node.js, FastAPI, Scikit-learn |
-| Identity Verification & Attendance | Automated identity verification and attendance tracking. | Python, OpenCV, SQLite |
-| [Portfolio](https://sidhu1819.github.io/portfolio/) | My personal portfolio and project showcase. | HTML, CSS, JavaScript |
+### 1. Smart Hotel Management System
 
----
+**AI-Powered Real-Time Hotel Table Monitoring**
 
-### 🛠️ Tech Stack
+- Developed a CCTV-based object detection system using YOLO and PyTorch.
+- Detected people, tables, plates, and leftover food.
+- Implemented table occupancy and cleanliness monitoring.
+- Built a real-time dashboard with backend API integration.
 
-**Languages**
+`Python` `YOLO` `PyTorch` `OpenCV` `FastAPI` `React` `PostgreSQL`
 
-Python • C++ • Java • JavaScript • SQL • Rust
+### 2. CRML Course Recommender
 
-**Frontend & Backend**
+**Machine Learning-Based Course Recommendation Platform**
 
-React • HTML • CSS • Node.js • FastAPI • REST APIs
+- Built a course recommendation engine using TF-IDF and collaborative filtering.
+- Integrated recommendation models through FastAPI.
+- Developed the application using React and Node.js.
 
-**AI & Machine Learning**
+`React` `Node.js` `FastAPI` `Scikit-learn`
 
-PyTorch • Scikit-learn • NLP • LLMs • RAG • LangChain • YOLO
+### 3. Automated Identity Verification & Attendance System
 
-**Databases & Cloud**
+**Computer Vision-Based Attendance System**
 
-PostgreSQL • MySQL • MongoDB • Google Cloud
+- Developed an automated identity verification system using OpenCV.
+- Implemented automated attendance tracking.
+- Reduced manual attendance entry time by 80%.
 
-**Tools**
+`Python` `OpenCV` `SQLite`
 
-Git • GitHub • Jupyter Notebook • VS Code
+### 4. Inventory Management System
 
----
+**Amaravathi Ice Factory – Digital Inventory Management**
 
-### 🎓 Education
+- Replaced paper-based inventory tracking with an automated database backend.
+- Designed relational database schemas.
+- Developed REST APIs for multi-user inventory tracking and sales reporting.
 
-**B.Tech – Computer Science Engineering (Data Science)**
+`PostgreSQL` `REST APIs` `Full-Stack Development`
 
-Anil Neerukonda Institute of Technology and Sciences (ANITS)
-
-2024 – 2028
-
----
-
-### 📜 Certifications & Achievements
-
-- Google Gen AI Academy – APAC Edition
-- IBM Q2D PEARL Data Science
-- Data Science Master – Scaler Topics
-- Human Computer Interface – NPTEL
+🔗 Explore more projects on my [Portfolio](https://sidhu1819.github.io/portfolio/).
 
 ---
 
-### 🤝 Let's Connect
+## 🛠️ Technical Skills
 
-I'm interested in AI engineering, software development, open-source contributions, and building impactful technology.
+### Programming Languages
 
-📧 832siddhartha@gmail.com
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 
-🌐 [Portfolio](https://sidhu1819.github.io/portfolio/)
+### AI & Machine Learning
 
-💻 [GitHub](https://github.com/sidhu1819)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white)
+
+`LLMs` `RAG` `NLP` `Embeddings` `YOLO` `Machine Learning` `AI Agents` `MCP`
+
+### Web & Backend Development
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+
+`HTML` `CSS` `JavaScript` `REST APIs` `MERN Stack`
+
+### Databases & Tools
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+
+`Jupyter Notebook` `VS Code` `GitHub`
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sidhu1819&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sidhu1819&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
+
+<img width="60%" src="https://streak-stats.demolab.com?user=sidhu1819&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+
+</div>
+
+---
+
+## 🎓 Education
+
+**Anil Neerukonda Institute of Technology and Sciences (ANITS)**  
+B.Tech – Computer Science Engineering (Data Science)  
+2024 – 2028 | CGPA: 9.02
+
+---
+
+## 🏆 Certifications & Achievements
+
+- Google Gen AI Academy – APAC Edition.
+- IBM Q2D PEARL Data Science – Certified Data Science Engineer.
+- Data Science Master – Scaler Topics.
+- Design and Implementation of Human Computer Interface – NPTEL.
+- Community Service Director – ANITS Rotaract Club.
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in exploring AI engineering, collaborating on open-source projects, and building intelligent applications.
+
+<div align="center">
+
+**Let's build something intelligent together! 🚀**
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Website-7C3AED?style=for-the-badge)](https://sidhu1819.github.io/portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/medapati-siddhartha-reddy-861999329)
+[![Email](https://img.shields.io/badge/Gmail-Send_Me_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:832siddhartha@gmail.com)
+
+</div>
+
